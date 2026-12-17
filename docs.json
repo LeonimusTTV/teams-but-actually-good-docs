@@ -3,11 +3,24 @@
   "theme": "mint",
   "name": "Teams but (actually) good",
   "colors": {
-    "primary": "#22d3ee",
-    "light": "#22d3ee",
-    "dark": "#0891b2"
+    "primary": "#2a3cff",
+    "light": "#c8f03c",
+    "dark": "#2a3cff"
   },
-  "favicon": "/images/tbag-logo-notext.ico",
+  "favicon": "/favicon.svg",
+  "fonts": {
+    "family": "Archivo",
+    "heading": {
+      "family": "Archivo",
+      "weight": 900
+    }
+  },
+  "background": {
+    "color": {
+      "light": "#e3e8ec",
+      "dark": "#141414"
+    }
+  },
   "navigation": {
     "tabs": [
       {
@@ -40,7 +53,10 @@
       }
     ]
   },
-  "logo": "/images/tbag-logo-horizental-croped.png",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
   "navbar": {
     "links": [],
     "primary": {
