@@ -3,92 +3,70 @@ title: "Sync"
 icon: "sync"
 ---
 
-In this page, you'll see how the Sync system works for TBAG
+Sync lets you share your Teams but (actually) good settings between browsers and devices. You can sync them with your Discord account, or keep a backup file without any account.
+
+You find the **Sync** section in the Teams but (actually) good settings. See [Usage](/usage) to open them.
 
 <Frame>
-  ![Tbag Sync](/images/tbag-sync.jpg)
+  ![Tbag Sync section, not connected](/images/tbag-sync-disconnected.jpg)
 </Frame>
 
-This is what the Sync section looks like in the Settings. As you can see, for now, only Discord login is supported.
+## Connect your Discord account
 
-## Login with Discord
+Everything happens from Teams. A short code makes sure you connect the right Teams to your account.
 
-Firstly, before pressing any other buttons, you need to log yourself using your Discord account, to do so, press the "Login with Discord button"
+<Steps>
+  <Step title="Start the connection">
+    Click **Connect with Discord**. A new tab opens, and Teams shows a code.
 
-<Frame>
-  ![Tbag Sync Login With Discord](/images/tbag-sync-login-with-discord.jpg)
-</Frame>
+    <Frame>
+      ![Tbag Sync waiting for confirmation with a code](/images/tbag-sync-waiting-confirmation.jpg)
+    </Frame>
 
-Once pressed, you'll be granted with either a login page, which you'll need to log yourself into Discord. Once logged you'll see this
+    If the tab didn't open, or you closed it, click **Open the login page**. To stop, click **Cancel**.
+  </Step>
+  <Step title="Log in with Discord">
+    In the new tab, log in with your Discord account.
+  </Step>
+  <Step title="Check the code and confirm">
+    The page asks you to confirm the connection. Check that the code on the page is the same as the code in Teams.
 
-<Frame>
-  ![Tbag Discord Oauth Screen](/images/tbag-discord-oauth-screen.jpg)
-</Frame>
+    <Frame>
+      ![Tbag Sync confirmation page with the code](/images/tbag-sync-confirm-code.jpg)
+    </Frame>
 
-<Info>
-  As you can see, TBAG will only need to get your username, avatar and banner, nothing more needs to be granted
-</Info>
+    If the codes match, click **Yes, connect**.
 
-Press "Authorize", you'll be redirected to Teams but (actually) good website, if you see this message, this means that the connection was successful, if not, please make an [issue on github](https://github.com/LeonimusTTV/teams-but-actually-good/issues/new?template=bug_report.yml)
+    <Warning>
+      If the codes don't match, or you didn't start the login from Teams yourself, don't click **Yes, connect**. Close the page.
+    </Warning>
+  </Step>
+  <Step title="Go back to Teams">
+    Teams is now connected to your sync account.
 
-<Frame>
-  ![Tbag Sync Successful](/images/tbag-sync-successful.jpg)
-</Frame>
+    <Frame>
+      ![Tbag Sync section, connected](/images/tbag-sync-connected.jpg)
+    </Frame>
+  </Step>
+</Steps>
 
-## Test Login
+## Upload your settings
 
-Now you can close this page to get back to Teams, once there, pres the "Test Login", this button will tell you if the login works, can be useful if you got an message saying that "No token was provided" or any other message when you try to `Upload` or `Download` your settings
+On the device that has the settings you want to keep, click **Upload settings**. This saves your current settings to your sync account.
 
-<Frame>
-  ![Tbag Sync Test Login Working](/images/tbag-sync-test-login-working.jpg)
-</Frame>
+## Download your settings
 
-If you see this, everything is fine, otherwise try to log yourself again with Discord
+On your other browsers and devices, connect the same Discord account, then click **Download settings**. This gets the settings you uploaded.
 
-## Upload Settings
+## Disconnect
 
-Now we want to upload our settings, so that they can be downloaded on another device / browser without any issues, to do so, just press the `Upload Settings` button
+Click **Disconnect** to disconnect Teams from your sync account.
 
-<Frame>
-  ![Tbag Sync Upload Settings](/images/tbag-sync-upload-settings.jpg)
-</Frame>
+## Use a backup file
 
-An alert will appear asking you if you really want to upload the settings, press `Ok` to accept and `Cancel` to cancel
+You don't need an account to keep a backup of your settings.
 
-<Frame>
-  ![Tbag Sync Upload Alert](/images/tbag-sync-upload-alert.jpg)
-</Frame>
+- Click **Export to a file** to save your settings to a file.
+- Click **Import from a file** to load settings from a file you exported.
 
-If you pressed `Ok`, a new page will open and you should see this
-
-<Frame>
-  ![Tbag Sync Upload Success](/images/tbag-sync-upload-success.jpg)
-</Frame>
-
-If you get an error message, please check that you're logged in with the `Test login` button
-
-## Download Settings
-
-This one require a bit more steps to complete, firstly press the `Open Download Settings Modal`
-
-<Frame>
-  ![Tbag Sync Download Settings Modal Button](/images/tbag-sync-download-settings-modal-button.jpg)
-</Frame>
-
-Once pressed you'll be greeted by this modal
-
-<Frame>
-  ![Tbag Sync Download Settings Modal](/images/tbag-sync-download-settings-modal.jpg)
-</Frame>
-
-The steps are really easy, press the `Download Settings` button, a new page will open, copy everything from that page, remove the default text in the editor and past what you copied
-
-Once done it should look like that
-
-<Frame>
-  ![Tbag Download Settings Modal Settings Downloaded](/images/tbag-download-settings-modal-settings-downloaded.jpg)
-</Frame>
-
-If you don't have any errors, the button `Restart Teams to apply changes` will appear, press on it and the settings will be applied
-
-And that's it ! If you've any questions, feel free to join the Discord
+If something doesn't work, please open an [issue on GitHub](https://github.com/LeonimusTTV/teams-but-actually-good/issues/new?template=bug_report.yml). If you have any questions, feel free to join the Discord.
